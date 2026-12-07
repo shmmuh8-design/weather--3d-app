@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-07T06:15",
+  "time": "2026-12-07T15:45",
   "interval": 900,
-  "temperature_2m": 21.6,
-  "relative_humidity_2m": 83,
-  "wind_speed_10m": 2.3,
-  "wind_direction_10m": 209
+  "temperature_2m": 27.6,
+  "relative_humidity_2m": 61,
+  "wind_speed_10m": 11.3,
+  "wind_direction_10m": 54
 }
