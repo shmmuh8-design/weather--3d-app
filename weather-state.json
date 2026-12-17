@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-17T23:30",
+  "time": "2026-12-18T03:00",
   "interval": 900,
-  "temperature_2m": 22.5,
-  "relative_humidity_2m": 62,
-  "wind_speed_10m": 2.6,
-  "wind_direction_10m": 155
+  "temperature_2m": 21.9,
+  "relative_humidity_2m": 57,
+  "wind_speed_10m": 0.6,
+  "wind_direction_10m": 162
 }
